@@ -1,4 +1,3 @@
-#ADTAG Vizury#
 Berikut adalah code adtag vizury :
 
 ```
