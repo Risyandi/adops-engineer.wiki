@@ -41,6 +41,23 @@ script type='text/javascript'>
     googletag.pubads().enableSingleRequest();
     googletag.pubads().collapseEmptyDivs();
     googletag.enableServices();
+```
+```
+var vizInt = vizPAM.getVizInterests();
+for (var i = 0; i < vizInt.length; i++) {
+var accept = vizInt[i]['size'];
+var adv = "adv" + vizInt[i]['size'];
+var imp = "imp" + vizInt[i]['size'];
+var acceptVal = vizInt[i]['int'];
+if (acceptVal){
+acceptVal = "true";
+pubads.setTargeting(accept, acceptVal);
+pubads.setTargeting(adv, vizInt[i]['adv']);
+pubads.setTargeting(imp, vizInt[i]['impr']);
+}
+}
+```
+```
   });
 </script>
 <!-- /95250053/NAMA_INVENTORY -->
