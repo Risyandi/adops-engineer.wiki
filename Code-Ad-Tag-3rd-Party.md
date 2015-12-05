@@ -39,7 +39,7 @@ script type='text/javascript'>
   googletag.cmd.push(function() {
     googletag.defineSlot('/95250053/NAMA_INVENTORY', [300, 250], 'div-gpt-ad-1444017687551-0').addService(googletag.pubads());
     googletag.pubads().enableSingleRequest();
-    googletag.pubads().collapseEmptyDivs();
+    googletag.pubads().collapseEmptyDivs(true);
     googletag.enableServices();
 
 var vizInt = vizPAM.getVizInterests();
