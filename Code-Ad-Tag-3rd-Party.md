@@ -17,7 +17,7 @@ pubads.setTargeting(imp, vizInt[i]['impr']);
 }
 }
 ```
-yang dimana code adtag diatas tersebut di include atau disisipkan diantara invocation code google DFP, sebagai contoh invocation code DFP yang dihasilkan oleh Google DFP adalah sebagai berikut :
+code adtag diatas tersebut di include atau disisipkan diantara invocation code google DFP, sebagai contoh invocation code DFP yang dihasilkan oleh Google DFP adalah sebagai berikut :
 
 ```
 script type='text/javascript'>
@@ -42,6 +42,7 @@ script type='text/javascript'>
     googletag.pubads().collapseEmptyDivs(true);
     googletag.enableServices();
 
+<!-- Code Ads Tag Vizury -->
 var vizInt = vizPAM.getVizInterests();
 for (var i = 0; i < vizInt.length; i++) {
 var accept = vizInt[i]['size'];
@@ -55,6 +56,8 @@ pubads.setTargeting(adv, vizInt[i]['adv']);
 pubads.setTargeting(imp, vizInt[i]['impr']);
 }
 }
+<!-- Code Ads Tag Vizury -->
+
   });
 </script>
 <!-- /95250053/NAMA_INVENTORY -->
