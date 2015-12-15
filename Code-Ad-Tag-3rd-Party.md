@@ -68,4 +68,16 @@ googletag.cmd.push(function() { googletag.display('div-gpt-ad-1444017687551-0');
 </script>
 </div>
 ```
+
+
+#AD TAGS FREAK OUT (Native Ads)
+Berikut adalah script female dari freakout native ads yang di implementasikan di kanal (Showbiz, Lifestyle, Health) dan untuk script general dari freakout native ads di implementasikan di kanal-kanal selain (Showbiz, Lifestyle, Health).
+Berikut Script freakout Female : 
+
+```
+<script src="http://js.mtburn.com/advs-instream.js"></script>
+<script type="text/javascript">MTBADVS.InStream.Default.run({"immediately":true})</script>
+<div data-advs-adspot-id="NDk5OjQ4NTY" style="display:none"></div>
+``` 
+dan untuk implementasi nya 
   
