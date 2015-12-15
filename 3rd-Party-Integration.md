@@ -1,6 +1,6 @@
 
 ###ADS TAG VIZURY
-Berikut adalah code adtag vizury :
+Berikut adalah script code vizury :
 
 ```Javascript
 var pubads = googletag.pubads();
@@ -18,7 +18,7 @@ pubads.setTargeting(imp, vizInt[i]['impr']);
 }
 }
 ```
-code adtag diatas tersebut di include atau disisipkan diantara invocation code google DFP, sebagai contoh invocation code DFP yang dihasilkan oleh Google DFP adalah sebagai berikut :
+Script code vizury diatas tersebut di include atau disisipkan diantara invocation code google `DFP`, sebagai contoh invocation code DFP yang dihasilkan oleh Google DFP adalah sebagai berikut :
 
 ```javascript
 script type='text/javascript'>
