@@ -72,9 +72,7 @@ googletag.cmd.push(function() { googletag.display('div-gpt-ad-1444017687551-0');
 
 
 
-
-
-#AD TAGS FREAK OUT (Native Ads)
+#AD TAG FREAK OUT
 Berikut adalah script female dari freakout native ads yang di implementasikan di kanal (Showbiz, Lifestyle, Health) dan untuk script general dari freakout native ads di implementasikan di kanal-kanal selain (Showbiz, Lifestyle, Health).
 Berikut Script freakout Female : 
 
@@ -84,4 +82,5 @@ Berikut Script freakout Female :
 <div data-advs-adspot-id="NDk5OjQ4NTY" style="display:none"></div>
 ``` 
 dan untuk implementasi nya 
-  
+
+ 
