@@ -1,10 +1,9 @@
 #Adform 
-```javascript <script language="javascript" src="http://track.adform.net/adfscript/?bn=123456;click=${CLICK_URL}"></script>
+```javascript 
+<script language="javascript" src="http://track.adform.net/adfscript/?bn=123456;click=${CLICK_URL}"></script>
 <noscript>
 <a href="${CLICK_URL}http://track.adform.net/C/?bn=123456;C=0" target="_blank">
-<img src="http://track.adform.net/adfserve/?bn=123456;srctype=4;ord=${CACHEBUSTER}" border="0" width="930" height="180" alt=""/>
-</a>
-</noscript>
+<img src="http://track.adform.net/adfserve/?bn=123456;srctype=4;ord=${CACHEBUSTER}" border="0" width="930" height="180" alt=""/></a></noscript>
 ```
 #Adgear
 ```<script type="text/javascript" language="JavaScript">
