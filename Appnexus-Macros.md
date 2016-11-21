@@ -6,7 +6,8 @@
 <img src="http://track.adform.net/adfserve/?bn=123456;srctype=4;ord=${CACHEBUSTER}" border="0" width="930" height="180" alt=""/></a></noscript>
 ```
 #Adgear
-```<script type="text/javascript" language="JavaScript">
+```javascript
+<script type="text/javascript" language="JavaScript">
 (function() {
 ADGEAR_SOURCE_CLICKTRACKER = "${CLICK_URL}";
 ADGEAR_SOURCE_CLICKTRACKER_EXPECTS_ENCODED = false;
@@ -23,10 +24,12 @@ proto + '//d.adgear.com' + '/impressions/ext/p=' +
 '1234' + '.js?AG_R=' + randomnum +
 (agref === "" ? "" : ("&AG_REF=" + encodeURIComponent(agref))) +
 '"></scr' + 'ipt>');
-})();
-</script>```
+})();</script>
+```
 #AdInterax
-```<SCRIPT>adx_U_555555="";adx_D_55555="${CLICK_URL}";adx_I_555555="";</SCRIPT>
+```javascript
+<SCRIPT>adx_U_555555="";adx_D_55555="${CLICK_URL}";adx_I_555555="";</SCRIPT>
 <SCRIPT SRC="http://mi.adinterax.com/js/denvernp,atencio_300X_seren,C=XXXXX,P=XXXXX/ad2.js?q=55555555" LANGUAGE="JavaScript"></SCRIPT>
 <NOSCRIPT><A HREF="${CLICK_URL}http://tr.adinterax.com/re/denvernp,atencio_300X_seren,C=XXXXXX ,P=XXXXX/0/0/tc,c:noscript/http://www.johnatencio.com/search?q=new+heart&x=16&y=9"><IMG SRC="http://tr.adinterax.com/re/XXXXXX,atencio_300X_seren,C=John_atencio,
-P=Scott/0/0/in,ti/http://mi.adinterax.com/customer/XXXXXXX/0/300x250_FL_newart.jpg?adxq=1282775581" BORDER=0></A></NOSCRIPT>```
+P=Scott/0/0/in,ti/http://mi.adinterax.com/customer/XXXXXXX/0/300x250_FL_newart.jpg?adxq=1282775581" BORDER=0></A></NOSCRIPT>
+```
