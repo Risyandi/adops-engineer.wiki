@@ -1,9 +1,9 @@
-#Url Secure
+# Url Secure
 `https://pubads.g.doubleclick.net/gampad/request-type?parameters`
-#Url Non-Secure
+# Url Non-Secure
 `http://pubads.g.doubleclick.net/gampad/request-type?parameters`
 
-#Request Type
+# Request Type
 |Request Type|Description|Example|
 |:----------:|:---------|:---------|
 |*Jump*|If the request URL contains /ad, the ad server returns an image creative or an internal redirect to an image creative.|`<img src="http://pubads.g.doubleclick.net/gampad/jump?iu=/12345/adunit&sz=728x90&c=12345">`|
