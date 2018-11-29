@@ -1,5 +1,5 @@
 
-###ADS TAG VIZURY
+## ADS TAG VIZURY
 Berikut adalah script code vizury :
 
 ```Javascript
@@ -69,10 +69,7 @@ googletag.cmd.push(function() { googletag.display('div-gpt-ad-1444017687551-0');
 </div>
 ```
 
-
-
-
-###ADS TAG FREAK OUT
+## ADS TAG FREAK OUT
 Berikut adalah script `female` dari freakout native ads yang di implementasikan di kanal (Showbiz, Lifestyle, Health) dan untuk script `general` dari freakout native ads di implementasikan di kanal-kanal selain (Showbiz, Lifestyle, Health).
 Berikut Script freakout Female : 
 
