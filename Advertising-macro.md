@@ -1,5 +1,5 @@
-Advertising macro adalah sebuah perubahan terhadap tags iklan, dimana fungsi macro ini adalah untuk melacak jumlah nilai impression atau click yang dimana nilai tersebut untuk data pembanding untuk pihak ketiga, tujuan nya untuk menyamakan dan membandingkan berapa persen perbedaan data yang terjadi dari pihak pertama, pihak kedua dan pihak ketiga.
-berikut adalah beberapa macro yang sering dipakai untuk beberap platform yang berbeda : 
+**Advertising macro** adalah sebuah perubahan terhadap tags iklan, dimana fungsi macro ini adalah untuk melacak jumlah nilai _impression_ atau _click_ yang dimana nilai tersebut untuk data pembanding untuk pihak ketiga, tujuan nya untuk menyamakan dan membandingkan berapa persen perbedaan data yang terjadi dari pihak pertama, pihak kedua dan pihak ketiga.
+berikut adalah beberapa macro yang sering dipakai untuk beberapa platform yang berbeda : 
 
 # Adform 
 ```javascript 
