@@ -1,3 +1,6 @@
+Advertising macro adalah sebuah perubahan terhadap tags iklan, dimana fungsi macro ini adalah untuk melacak jumlah nilai impression atau click yang dimana nilai tersebut untuk data pembanding untuk pihak ketiga, tujuan nya untuk menyamakan dan membandingkan berapa persen perbedaan data yang terjadi dari pihak pertama, pihak kedua dan pihak ketiga.
+berikut adalah beberapa macro yang sering dipakai untuk beberap platform yang berbeda : 
+
 # Adform 
 ```javascript 
 <script language="javascript" src="http://track.adform.net/adfscript/?bn=123456;click=${CLICK_URL}"></script>
